@@ -1,0 +1,50 @@
+.header {
+  text-align: center;
+}
+.header h1 {
+  font-size: 40px;
+  text-transform: capitalize;
+  font-family: cursive;
+}
+#span1 {
+  color: red;
+}
+#span2 {
+  color: green;
+}
+.header img {
+  height: 400px;
+  width: 500px;
+  border-radius: 50%;
+  border: 10px solid red;
+  box-shadow: 5px 2px 25px 10px rgba(8, 6, 18, 0.81);
+}
+.header p {
+  /* background-color: blanchedalmond; */
+  margin: 10px 80px;
+  font-size: 20px;
+}
+h4 {
+  text-transform: capitalize;
+  font-size: 40px;
+  /* background: #c0b5b5; */
+  /* padding-left: 60px; */
+}
+.review1 {
+  background: #c0b5b5;
+  padding: 20px;
+  margin: 40px;
+  border-radius: 20px;
+}
+.review1 img {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+}
+/* .side-image {
+  padding-left: 50px;
+  padding-top: 10px;
+} */
+.review1 p {
+  font-size: 20px;
+}
